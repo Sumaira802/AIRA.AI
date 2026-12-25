@@ -1,0 +1,5 @@
+python-docx
+yt-dlp
+pywinauto
+pillow
+pypdf
