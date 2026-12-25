@@ -1,0 +1,20 @@
+name: aira_frontend
+description: AIRA.AI desktop assistant frontend
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.3
+  http: ^1.7.0
+  shared_preferences: ^2.3.3
+  file_picker: ^13.6.3
+  url_launcher: ^6.3.1
+  provider: ^6.1.6
+  window_manager: 0.4.3
+flutter:
+  uses-material-design: true

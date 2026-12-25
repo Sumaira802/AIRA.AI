@@ -1,0 +1,10 @@
+^D:\FYP\AIRA\FRONTEND\BUILD\WINDOWS\X64\CMAKEFILES\2A21CB9CDCB9CACECAA7A0F7A0DADAA9\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

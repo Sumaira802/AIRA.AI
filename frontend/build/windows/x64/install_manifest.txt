@@ -1,0 +1,14 @@
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/icudtl.dat
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/flutter_windows.dll
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/screen_retriever_windows_plugin.dll
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/url_launcher_windows_plugin.dll
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/window_manager_plugin.dll
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/dartjni.dll
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
+D:/FYP/aira/frontend/build/windows/x64/runner/Debug/data/flutter_assets/shaders/stretch_effect.frag
